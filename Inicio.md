@@ -1,0 +1,42 @@
+# La Gaceta Galénica
+
+Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado, gestionado y editado por la Coordinación de Docencia del Servicio de Urgencias de la Policlínica Lic. Manuel María Valdés. Es un boletín que se publica el primer miércoles de cada mes y que consta principalmente de un editorial, una biografía de un personaje destacado de la historia de la medicina panameña o universal y una revisión central sobre un tema de preferencia de medicina de urgencias.
+
+## Secciones
+
+* Biografía: Esta sección alterna de mes a mes resaltando los aportes de personas que han hecho aportes al desarrollo de la medicina panameña y medicina universal.
+* Tema central: Con variaciones de mes a mes, se consideran de preferencia aportaciones relacionadas al personaje mencionado en la biografía, con la medicina de emergencias, aunque el compás está abierto a cualquier colaboración. Estos manuscritos se envían para revisión por un asesor de la especialidad afín al tema.
+* Farmacovigilancia: es una sección en esbozo para realizar anuncios relacionados con farmacovigilancia.
+* Perlas estadísticas: es una sección en esbozo donde se planea de manera corta introducir un tema relacionado con estadística y epidemiología.
+
+## Organización de temas
+
+### Vol 1 No 2 - Noviembre 2022
+
+* Biografía: Carlos Finlay
+* Tema central: Enfermedades tropicales transmitidas por mosquitos
+
+### Vol 1 No 3 - Diciembre 2022
+
+* Biografía: Augusto Samuel Boyd
+* Tema central: Tuberculosis
+
+### Vol 2 No 1 - Enero 2023
+
+* Biografía: Santiago Ramón y Cajal
+* Tema central: 
+
+### Vol 2 No 2 - Febrero 2023
+
+* Biografía:
+* Tema central:
+
+### Vol 2 No 3 - Marzo 2023
+
+* Biografía:
+* Tema central:
+
+### Vol 2 No 4 - Abril 2023
+
+* Biografía:
+* Tema central:
