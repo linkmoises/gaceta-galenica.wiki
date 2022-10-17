@@ -46,8 +46,8 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 * Tema central:
 
 ### Vol 2 No 6 - Junio 2023
-* Biografía: 
-* Tema central:
+* Biografía: Thomas Dawber
+* Tema central: Crisis hipertensivas 
 
 ### Vol 2 No 7 - Julio 2023
 * Biografía: Rosa María Britton
