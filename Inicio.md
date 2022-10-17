@@ -33,7 +33,7 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 
 ### Vol 2 No 3 - Marzo 2023
 
-* Biografía: 
+* Biografía: Plinio Valdés 
 * Tema central: 
 
 ### Vol 2 No 4 - Abril 2023
