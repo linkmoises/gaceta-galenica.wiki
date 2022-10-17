@@ -33,10 +33,26 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 
 ### Vol 2 No 3 - Marzo 2023
 
-* Biografía: Thomas Owens Jaén 
-* Tema central: 
+* Biografía: Rosa María Britton
+* Tema central: Preeclampsia postparto
 
 ### Vol 2 No 4 - Abril 2023
 
 * Biografía: Paul Langerhans
 * Tema central: Manejo de la Cetoacidosis diabética
+
+### Vol 2 No 5 - Mayo 2023
+* Biografía: 
+* Tema central:
+
+### Vol 2 No 6 - Junio 2023
+* Biografía: 
+* Tema central:
+
+### Vol 2 No 7 - Julio 2023
+* Biografía: 
+* Tema central:
+
+### Vol 2 No 8 - Agosto 2023
+* Biografía: Thomas Owens Jaén 
+* Tema central:
