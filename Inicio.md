@@ -4,8 +4,8 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 
 ## Secciones
 
-* Biografía: Esta sección alterna de mes a mes resaltando los aportes de personas que han hecho aportes al desarrollo de la medicina panameña y medicina universal.
-* Tema central: Con variaciones de mes a mes, se consideran de preferencia aportaciones relacionadas al personaje mencionado en la biografía, con la medicina de emergencias, aunque el compás está abierto a cualquier colaboración. Estos manuscritos se envían para revisión por un asesor de la especialidad afín al tema.
+* **Biografía**: Esta sección alterna de mes a mes resaltando los aportes de personas que han hecho aportes al desarrollo de la medicina panameña y medicina universal.
+* **Tema central**: Con variaciones de mes a mes, se consideran de preferencia aportaciones relacionadas al personaje mencionado en la biografía, con la medicina de emergencias, aunque el compás está abierto a cualquier colaboración. Estos manuscritos se envían para revisión por un asesor de la especialidad afín al tema.
 * Farmacovigilancia: es una sección en esbozo para realizar anuncios relacionados con farmacovigilancia.
 * Perlas estadísticas: es una sección en esbozo donde se planea de manera corta introducir un tema relacionado con estadística y epidemiología.
 
@@ -13,8 +13,8 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 
 ### Vol 1 No 2 - Noviembre 2022
 
-* Biografía: Carlos Finlay
-* Tema central: Enfermedades tropicales transmitidas por mosquitos
+* Biografía: Carlos Juan Finlay
+* Tema central: Enfermedades tropicales transmitidas por mosquitos: Malaria y Fiebre Amarilla
 
 ### Vol 1 No 3 - Diciembre 2022
 
@@ -23,20 +23,20 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 
 ### Vol 2 No 1 - Enero 2023
 
-* Biografía: Santiago Ramón y Cajal
-* Tema central: 
+* Biografía: Santiago Pi Suñer
+* Tema central: SIRS vs qSOFA en urgencias
 
 ### Vol 2 No 2 - Febrero 2023
 
-* Biografía:
-* Tema central:
+* Biografía: Santiago Ramón y Cajal
+* Tema central: Encefalopatía asociada a sepsis
 
 ### Vol 2 No 3 - Marzo 2023
 
-* Biografía:
-* Tema central:
+* Biografía: Thomas Owens Jaén 
+* Tema central: 
 
 ### Vol 2 No 4 - Abril 2023
 
-* Biografía:
-* Tema central:
+* Biografía: Paul Langerhans
+* Tema central: Manejo de la Cetoacidosis diabética
