@@ -11,6 +11,11 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 
 ## Organización de temas
 
+### Vol 1 No 1 - Septiembre - Octubre 2022
+
+* Biografía: Manuel María Valdés 
+* Tema central: Fibrilación auricular diagnóstico y manejo en urgencias
+
 ### Vol 1 No 2 - Noviembre 2022
 
 * Biografía: Carlos Juan Finlay
