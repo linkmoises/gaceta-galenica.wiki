@@ -42,7 +42,7 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 * Tema central: Manejo de la Cetoacidosis diabética
 
 ### Vol 2 No 5 - Mayo 2023
-* Biografía: 
+* Biografía: Francisco Orts Llorca
 * Tema central:
 
 ### Vol 2 No 6 - Junio 2023
