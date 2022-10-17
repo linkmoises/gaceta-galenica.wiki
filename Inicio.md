@@ -56,3 +56,19 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 ### Vol 2 No 8 - Agosto 2023
 * Biografía: Thomas Owens Jaén 
 * Tema central:
+
+### Vol 2 No 9 - Septiembre 2023
+* Biografía:
+* Tema central:
+
+### Vol 2 No 10 - Octubre 2023
+* Biografía:
+* Tema central:
+
+### Vol 2 No 11 - Noviembre 2023
+* Biografía:
+* Tema central:
+
+### Vol 2 No 12 - Diciembre 2023
+* Biografía:
+* Tema central:
