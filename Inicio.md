@@ -12,68 +12,37 @@ Bienvenido al proyecto Gaceta Galénica. Este es un boletín científico creado,
 ## Organización de temas
 
 ### Vol 1 No 1 - Septiembre - Octubre 2022
-
 * Biografía: Manuel María Valdés 
 * Tema central: Fibrilación auricular diagnóstico y manejo en urgencias
 
-### Vol 1 No 2 - Noviembre 2022
-
-* Biografía: Carlos Juan Finlay
-* Tema central: Enfermedades tropicales transmitidas por mosquitos: Malaria y Fiebre Amarilla
-
-### Vol 1 No 3 - Diciembre 2022
-
-* Biografía: Augusto Samuel Boyd
-* Tema central: Tuberculosis
-
 ### Vol 2 No 1 - Enero 2023
-
-* Biografía: Santiago Pi Suñer
-* Tema central: SIRS vs qSOFA en urgencias
-
-### Vol 2 No 2 - Febrero 2023
-
-* Biografía: Santiago Ramón y Cajal
-* Tema central: Encefalopatía asociada a sepsis
-
-### Vol 2 No 3 - Marzo 2023
-
-* Biografía: Plinio Valdés 
-* Tema central: 
-
-### Vol 2 No 4 - Abril 2023
-
-* Biografía: Paul Langerhans
-* Tema central: Manejo de la Cetoacidosis diabética
-
-### Vol 2 No 5 - Mayo 2023
-* Biografía: Francisco Orts Llorca
-* Tema central:
-
-### Vol 2 No 6 - Junio 2023
 * Biografía: Thomas Dawber
 * Tema central: Crisis hipertensivas 
 
-### Vol 2 No 7 - Julio 2023
+### Vol 2 No 1 - Febrero 2023
+* Biografía: Paul Langerhans
+* Tema central: Manejo de la Cetoacidosis diabética
+
+### Vol 2 No 2 - Abril 2023
+* Biografía: Augusto Samuel Boyd
+* Tema central: Tuberculosis
+
+### Vol 2 No 3 - Junio 2023
 * Biografía: Rosa María Britton
 * Tema central: Preeclampsia postparto
 
-### Vol 2 No 8 - Agosto 2023
+### Vol 2 No 4 - Agosto 2023
 * Biografía: Thomas Owens Jaén 
 * Tema central:
 
-### Vol 2 No 9 - Septiembre 2023
-* Biografía:
-* Tema central:
+### Vol 2 No 5 - Octubre 2023
+* Biografía: Santiago Pi Suñer
+* Tema central: SIRS vs qSOFA en urgencias
 
-### Vol 2 No 10 - Octubre 2023
-* Biografía:
-* Tema central:
+### Vol 2 No 6 - Diciembre 2023
+* Biografía: Carlos Juan Finlay
+* Tema central: Enfermedades tropicales transmitidas por mosquitos: Malaria y Fiebre Amarilla
 
-### Vol 2 No 11 - Noviembre 2023
-* Biografía:
-* Tema central:
-
-### Vol 2 No 12 - Diciembre 2023
-* Biografía:
-* Tema central:
+### Temas sin fecha
+* Biografía: Santiago Ramón y Cajal
+* Tema central: Encefalopatía asociada a sepsis
